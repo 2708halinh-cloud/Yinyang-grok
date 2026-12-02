@@ -1,0 +1,39 @@
+{
+  "docLuc": "2026-12-02T11:54:26Z",
+  "online": {
+    "ten": "Super-AI-Flatform",
+    "deviceId": "7cb05fd3-3ad7-4f66-9ee2-a75020fa0621"
+  },
+  "offline": [
+    {
+      "ten": "Super-AI-Flatform",
+      "deviceId": "695e32e8-2b36-4d51-a921-754caa2d4872",
+      "thay": "179h"
+    },
+    {
+      "ten": "DESKTOP-86ITNQ4",
+      "deviceId": "bca58242-9cf0-407e-afb4-fb9ecfcce34b",
+      "thay": "680h"
+    }
+  ],
+  "module": {
+    "path": "D:\\SENSOR_LOGS\\windows_SENSON.CSV",
+    "bytes": 38375,
+    "lines": 3,
+    "sha256": "fed1b28002f644a76856461afb30d2784d62091f5633000cac60146f8bdf2435",
+    "modified": "2026-12-02T00:07:58.438Z",
+    "cot5": "Hệ thống: GIGABYTE B560M H V2"
+  },
+  "mainboard": {
+    "path": "D:\\SENSOR_LOGS\\PC-SUPER-AI.HTM",
+    "bytes": 255052,
+    "lines": 4561,
+    "sha256": "ec0bf656467231726cd9e82be596ffc31edf1ab94726fd93fcb4bb57751c653c",
+    "modified": "2026-11-17T15:57:06.220Z",
+    "dauHex": "3C21444F",
+    "hwinfo": true,
+    "licenseStatusInFile": false
+  },
+  "driveFolder": "15UhDeewEVrzsV2lAkjZVaPE2E-SgbYLT",
+  "driveCoTenTep": false
+}
