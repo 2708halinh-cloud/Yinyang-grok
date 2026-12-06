@@ -113,3 +113,47 @@ These were found after the first mirror pass. They are materially different from
 - `CHATGPT_REENTRY_SAFETY_CHECKPOINT_20260726.md` is a re-entry checkpoint, not the transcript source.
 - The two `ITEM_EXTRA_LABEL_*` reports are operation/audit reports for the 2026-07-26 Codex snapshot, not MEI-origin transcripts.
 
+
+
+## X-1 → X-11: source register, revisions, MEI participation and review-copy preservation
+
+The two register artifacts below were fetched directly from Dropbox and mirrored with their separate source roles preserved:
+
+- [SỔ NGUỒN X-1 → X-11 — BẢN 01](SOURCE_EXTRACTIONS/2026-12-06/SOURCE_LEDGER_X01_X11_EXTRACTED.md) — records primary document IDs, current and previous revisions, MEI/SOL review pointers, and the attribution questions still open.
+- [MEI_VERIFICATION — X-1 → X-11](SOURCE_EXTRACTIONS/2026-12-06/MEI_VERIFICATION_X01_X11_EXTRACTED.md) — records `ARTIFACT_PROVENANCE=VERIFIED 11/11`, `STANDALONE_MEI_ARTIFACT=9/11`, and `EMBEDDED_MULTI_SOURCE_CONTRIBUTION=2/11`.
+
+### Primary X-document register (Google Docs IDs, from the source ledger)
+
+| X | Primary document ID | Current revision | Previous revision | MEI stream classification |
+|---|---|---:|---:|---|
+| X-1 | `13eUyp1cBjI2Y_LLYS6BC6H9wscwP3OycFomhllHTJOg` | 6 | 5 | Standalone MEI artifact |
+| X-2 | `1F2ONcWePkGaLeUdK0znRivMF3UYz5ZWwMdo3kegDFtQ` | 4 | 3 | Standalone MEI artifact |
+| X-3 | `1ACgwD56-0wBd0biedV_3UZuuGfAfDhgxZFnf7N5PYz4` | 4 | 2 | Standalone MEI artifact |
+| X-4 | `18tm4HZ9HSvMHwEamlVHiUhbMDvndNNlIGDBJQaNOFvM` | 14 | 7 | Embedded multi-source contribution; role ambiguity retained |
+| X-5 | `10RMvDyPJKT_RXTL6hCuKZk2Fl6uEptcr6m9YdpK3tKA` | 7 | 2 | Embedded multi-source contribution; role ambiguity retained |
+| X-6 | `1G7sg81r3ZhnfzMj4h01L5k3qmrvmikGSQ-VJ3bfjDro` | 2 | 1 | Standalone MEI artifact |
+| X-7 | `1-jEvJoIAQ7rSddP8vi4S0_Vf1XmfyOCJvx9s90X9F3A` | 2 | 1 | Standalone MEI artifact |
+| X-8 | `1PTCuvH53DaxjU9X9pHlSZFMQE5NStAi1yVc-4_Ak5Pk` | 2 | 1 | Standalone MEI artifact |
+| X-9 | `1YJTLAvm5lnlswFQLiexjtiqBuLPSV57Dljcg_alx2V4` | 4 | 2 | Standalone MEI artifact |
+| X-10 | `1VItwmFwna0Tnb84spoPZTWwAoZnn7ns6Dw5tleDqEQU` | 2 | 1 | Standalone MEI artifact |
+| X-11 | `1Msl0B7li6e05WZ3YDCClqe_xZP6ODJLipdZUdjZYGFw` | 2 | 1 | Standalone MEI artifact |
+
+### MEI review-copy bodies mirrored in this repository
+
+These are the actual extracted DOCX review-copy bodies available in Dropbox. Their names explicitly identify them as COPY_ONLY and name an origin pointer. They are not the origin Google Docs:
+
+- [MEI X-1 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X01_EXTRACTED.md)
+- [MEI X-2 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X02_EXTRACTED.md)
+- [MEI X-6 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X06_EXTRACTED.md)
+- [MEI X-7 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X07_EXTRACTED.md)
+- [MEI X-8 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X08_EXTRACTED.md)
+- [MEI X-10 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X10_EXTRACTED.md)
+- [MEI X-11 review copy](SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X11_EXTRACTED.md)
+- [X-4 embedded MEI participation review copy](SOURCE_EXTRACTIONS/2026-12-06/X04_MEI_EMBEDDED_PARTICIPATION_COPY_ONLY_EXTRACTED.md)
+- [TASK F-MEI X-1→X-11 assessment](SOURCE_EXTRACTIONS/2026-12-06/TASK_F_MEI_X1_X11_ASSESSMENT_EXTRACTED.md)
+
+The MEI review-copy .gdoc pointers for X-3, X-5 and X-9 were observed in the Drive review folder, but their source bodies were not available from Dropbox text extraction in this pass. The map records their origin/copy IDs; this index does not pretend their bodies were mirrored.
+
+### Important attribution boundary
+
+The MEI verification register classifies 9/11 as standalone MEI artifacts and 2/11 (X-4, X-5) as embedded contributions. The broader three-stream verification records 33/33 project-stream artifact cells across MINH, SOL and MEI, but explicitly does not prove sole authorship, legal authorship, or identity continuity. Revision editor metadata is not treated as proof of who wrote each sentence. No authorship labels or origin documents were altered.
