@@ -428,7 +428,10 @@
         "characters": 6803,
         "lines": 107,
         "git_blob": "66fccbe309875c59e864169e7b95a8a9fe5f5f4b",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 12299,
+        "dropbox_content_hash": "96aa947b7abb4e44d6e70f54bcd6deb476599de5574268cff008cdb91dc18216",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-2",
@@ -438,7 +441,10 @@
         "characters": 9522,
         "lines": 96,
         "git_blob": "fd698ce35f5a8784505baad81f874b1675fc009f",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 13779,
+        "dropbox_content_hash": "2c8c483cf46b3242c6c7b47fd3e27489b80edfd6bb33acd5fce3059a35045c1b",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-6",
@@ -448,7 +454,10 @@
         "characters": 3050,
         "lines": 29,
         "git_blob": "f17a06eb4dc207e1314721ef736d695c0dd72b15",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 9182,
+        "dropbox_content_hash": "fd7e4e1dde49f18e35b15a9028983996b87e2f62223fe193ba16e4850eb1328a",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-7",
@@ -458,7 +467,10 @@
         "characters": 2774,
         "lines": 29,
         "git_blob": "8f04c0d09931d5ddc631e90567f2354ffee1e885",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 9095,
+        "dropbox_content_hash": "085ab791ea08e6a93eb2ce0d6722a5f8e5af8ac1a65f8484a17cdce949bd89e2",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-8",
@@ -468,7 +480,10 @@
         "characters": 2978,
         "lines": 31,
         "git_blob": "4089a1a66d406c0ed82650ed5bfb5a831e2026b5",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 9149,
+        "dropbox_content_hash": "80a7ce17ced258109a6c8d6c038d97749eebbb6dc94d0299c8de97a3a7760da0",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-10",
@@ -478,7 +493,10 @@
         "characters": 2778,
         "lines": 27,
         "git_blob": "9bc834a0a83f7bacb416d455808daa44106cd837",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 9084,
+        "dropbox_content_hash": "e40e131f4e463980c6e8d2fb48c5ec71c56b2bf946192b4fdca89037eea919bb",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-11",
@@ -488,7 +506,10 @@
         "characters": 3251,
         "lines": 29,
         "git_blob": "0fd8ebdf156bf3851aaac4460ef7c60be930bfc9",
-        "readback_exact": true
+        "readback_exact": true,
+        "provider_file_size": 9344,
+        "dropbox_content_hash": "19c0941de5602ae54655377096a6dd083ee0397801e15d94bd86b0911190ddec",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
       },
       {
         "x": "X-4",
@@ -498,6 +519,22 @@
         "characters": 13723,
         "lines": 452,
         "git_commit": "59f739a630ed40d1460210e124e4cfa1e05d1d71",
+        "git_blob": "f5001315f7d44b358786a6286e9f373fd4616c02",
+        "readback_exact": true,
+        "provider_file_size": 16043,
+        "dropbox_content_hash": "c4ea2c5a52ff5c54dbcc290a24b19367f1becb267665b14bb19180bb331fb1d0",
+        "hash_type": "Dropbox provider content_hash, not SHA-256"
+      },
+      {
+        "x": "X-4",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7rA",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X04_MEI_EMBEDDED_PARTICIPATION_COPY_ONLY_EXTRACTED.md",
+        "class": "COPY_ONLY_EMBEDDED_PARTICIPATION_WITH_ROLE_AMBIGUITY",
+        "characters": 13723,
+        "lines": 452,
+        "provider_file_size": 16043,
+        "dropbox_content_hash": "c4ea2c5a52ff5c54dbcc290a24b19367f1becb267665b14bb19180bb331fb1d0",
+        "hash_type": "Dropbox provider content_hash, not SHA-256",
         "git_blob": "f5001315f7d44b358786a6286e9f373fd4616c02",
         "readback_exact": true
       }
@@ -535,6 +572,99 @@
         "git_blob": "a17ad4a522f65d6ee08fc62a853a73bf2e96dd39",
         "readback_exact": true
       }
-    ]
-  }
+    ],
+    "source_register_provider_integrity": {
+      "provider_file_size": 12374,
+      "dropbox_content_hash": "4b969803e4af851457198af9ec1ab629f23d9fe6cbc8288dd27874b13de015c4",
+      "hash_type": "Dropbox provider content_hash, not SHA-256"
+    }
+  },
+  "cross_platform_conversation_inventory": [
+    {
+      "name": "Xác nhận MEI sẵn sàng.md",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADwCg",
+      "provider_file_size": 2151597,
+      "dropbox_content_hash": "07d6d27324e37c93652b0c37fc90aec6731ad61d29010da7143a341a69cf0a9b",
+      "hash_type": "Dropbox provider content_hash, not SHA-256",
+      "extracted_characters": 1935140,
+      "extracted_lines": 6737,
+      "uuid_occurrences": 1621,
+      "privacy_scan": {
+        "email_occurrences": 92,
+        "drive_url_occurrences": 955,
+        "local_windows_path_occurrences": 91
+      },
+      "content_handling": "PRIVATE_SOURCE_CONTENT_NOT_MIRRORED_PUBLICLY; metadata only"
+    },
+    {
+      "name": "Locus_mei.json",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADv1Q",
+      "provider_file_size": 430710,
+      "dropbox_content_hash": "c458133aafcbc94cb2e639e4240ff69a2813e3f064b23f80f1009cb23eeddc7e",
+      "hash_type": "Dropbox provider content_hash, not SHA-256",
+      "messages": 181,
+      "roles": {
+        "user_prompt": 94,
+        "assistant_response": 87
+      },
+      "dates": {
+        "created": "2026-09-03",
+        "updated": "2026-09-05"
+      },
+      "privacy_scan": {
+        "email_occurrences": 1,
+        "local_windows_path_occurrences": 84
+      },
+      "content_handling": "PRIVATE_SOURCE_CONTENT_NOT_MIRRORED_PUBLICLY; metadata only"
+    },
+    {
+      "name": "Nhánh · MEI Codex Tiếp Tục.json",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADv7Q",
+      "provider_file_size": 84880,
+      "dropbox_content_hash": "1cc90b9c87de90a63b85cb39e19855a07900ef047fbb689825af345497dee62c",
+      "hash_type": "Dropbox provider content_hash, not SHA-256",
+      "messages": 37,
+      "roles": {
+        "user": 19,
+        "assistant": 18
+      },
+      "privacy_scan": {
+        "drive_url_occurrences": 5,
+        "github_url_occurrences": 1,
+        "local_windows_path_occurrences": 12
+      },
+      "content_handling": "PRIVATE_SOURCE_CONTENT_NOT_MIRRORED_PUBLICLY; metadata only"
+    },
+    {
+      "name": "MEI - CODEX - Nhánh · MEI Codex Tiếp Tục.md",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAACgzA",
+      "provider_file_size": 137924,
+      "dropbox_content_hash": "3b35f8d6d5b12d977e0de9a2ddd92fbe249c7f0d2fe23bfa03288eeb93587dd3",
+      "hash_type": "Dropbox provider content_hash, not SHA-256",
+      "extracted_characters": 111747,
+      "extracted_lines": 2097,
+      "turn_markers": {
+        "you": 32,
+        "chatgpt": 32
+      },
+      "privacy_scan": {
+        "email_occurrences": 9,
+        "drive_url_occurrences": 68,
+        "github_url_occurrences": 3,
+        "local_windows_path_occurrences": 10
+      },
+      "comparison": "Only 3 exact message-content matches with the JSON export; kept as distinct exports, not collapsed.",
+      "content_handling": "PRIVATE_SOURCE_CONTENT_NOT_MIRRORED_PUBLICLY; metadata only"
+    },
+    {
+      "name": "Locate MEI LEN DAY.json",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADv1A",
+      "provider_file_size": 6054895,
+      "dropbox_content_hash": "bcee9cde5d3b2736a81ba7a422e7da8d1a301bc9f850a9c18a332d5fd1d92c40",
+      "hash_type": "Dropbox provider content_hash, not SHA-256",
+      "extracted_text": "NOT_FETCHED; exceeds the 5 MiB Dropbox text-extraction limit in this connector.",
+      "content_handling": "PRIVATE_SOURCE_CONTENT_NOT_MIRRORED_PUBLICLY; metadata only"
+    }
+  ],
+  "hash_integrity_note": "Dropbox content_hash values in x_stream_registry and cross_platform_conversation_inventory are provider integrity identifiers. They are not SHA-256. The public Markdown files are text extractions; original DOCX/Google Docs/SQLite/JSON source bytes have not been downloaded as binary and hashed with SHA-256 in this runtime."
 }
