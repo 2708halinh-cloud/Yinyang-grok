@@ -848,5 +848,16 @@
     ],
     "report_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_00D_N_PLUS_RECONNECT_READBACK_2026_08_16_EXTRACTED.md"
   },
-  "historical_hash_boundary": "The SHA-256 values above are source-reported in the 00D historical readback artifact. They are not presented as newly recomputed in this turn. The current Dropbox content_hash values remain a separate provider integrity field."
+  "historical_hash_boundary": "The SHA-256 values above are source-reported in the 00D historical readback artifact. They are not presented as newly recomputed in this turn. The current Dropbox content_hash values remain a separate provider integrity field.",
+  "excluded_uploads": [
+    {
+      "uploaded_filename": "MEI.txt",
+      "observed_file_type": "HTML document / Unicode UTF-8",
+      "provider_local_size_bytes": 3398147,
+      "classification": "NON_MEI_TRANSCRIPT / GOOGLE_RECAPTCHA_CONFIGURATION_EXPORT",
+      "reason": "The uploaded file contains Google reCAPTCHA setup/configuration data including a secret key. It is not a MEI journal, transcript, X register, or source carrier. It was not copied into the public mirror and no key material is recorded here.",
+      "handling": "EXCLUDED_FROM_PUBLIC_MIRROR; SECRET_MATERIAL_NOT_REPRODUCED",
+      "safety_note": "If the reCAPTCHA secret shown in the uploaded export is still active, rotate it in the Google Cloud project."
+    }
+  ]
 }
