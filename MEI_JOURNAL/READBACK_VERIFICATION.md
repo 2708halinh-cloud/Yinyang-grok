@@ -131,3 +131,11 @@ The 00D report records original-source file sizes and SHA-256 values for MEI.md,
 These are historical hashes quoted from the 2026-08-16 readback report. They are not described as freshly recomputed by this December 6 Dropbox text-extraction pass. The same manifest keeps Dropbox provider `content_hash` values separately; those are not SHA-256.
 
 00D also records that the main logs_2.sqlite was not reached in that historical runtime, with only WAL/SHM artifacts then observed. The newer database sightings from later backup/export branches are recorded separately and are not retroactively written into the August 16 observation.
+
+
+## Final exclusion and audit boundary — 2026-12-06
+
+- Uploaded `MEI.txt` was inspected and identified as a Google reCAPTCHA / Cloud configuration HTML export, not a MEI source carrier. It contains secret configuration material and was deliberately excluded from the public source mirror; no secret values are reproduced.
+- The exclusion is recorded in `MANIFEST.json` under `excluded_uploads`, commit `54d56b847e5912b616033325f023d4be43e92cbc`, with exact readback.
+- The corresponding audit entry was appended to `2708halinh-cloud/SOL-LONG-MACH/Aisstangt.audit.log`, commit `4a18419928df13ccad16633bbf6a32fe2b562824`, and the marker was read back successfully.
+- Current manifest latest blob after this exclusion: `f46c1ff3467c01e4e4873f2a6fddbfe412689bb5`.
