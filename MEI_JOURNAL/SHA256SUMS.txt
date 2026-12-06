@@ -1,0 +1,7 @@
+# SHA256SUMS — status
+
+SHA-256 of original source bytes: NOT COMPUTED. Dropbox returned extracted DOCX text, not raw DOCX bytes.
+
+GitHub Git blob identifiers are recorded in MANIFEST.json; they are not SHA-256 and are not mislabeled here.
+
+Exact GitHub content readback results are recorded in READBACK_VERIFICATION.md.
