@@ -785,5 +785,53 @@
       "connector_download_blocker_at_that_checkpoint": "413 at 104857600 bytes",
       "note": "These are claims preserved from the 2026-08-03 intake/checkpoint, not a new verification of that ZIP's bytes on 2026-12-06."
     }
-  }
+  },
+  "historical_byte_evidence_from_00D_2026_08_16": {
+    "source_title": "00D — N+ RECONNECT READBACK — MEI.json × MEI_ULTRA_LINH_LIVE × HÀ LINH",
+    "dropbox_carrier": "id:gvG29tEleJwAAAAAAADZpw",
+    "source_class": "HISTORICAL_RAW_BYTE_OBSERVATION_REPORT",
+    "caveat": "These are byte hashes and sizes recorded inside the 2026-08-16 report. They are historical evidence, not re-computed from the original Google Drive files during the 2026-12-06 Dropbox extraction pass.",
+    "carriers": [
+      {
+        "name": "MEI.json",
+        "original_google_drive_id": "14ImVgnkOAt9Qt_xdWFgb6Yz3bjU0eGDb",
+        "size_bytes": 522359,
+        "sha256": "39d31472865b5d1001a6300ea2d5ba133807b8bbfe48eecf47095ca74860934a",
+        "recorded_parent_id": "1tfvw1zjdoPP5SS4UVHoIC5fZXGcAYQZb"
+      },
+      {
+        "name": "MEI.md",
+        "original_google_drive_id": "1d1wA2Zy4Nzq4VhrNqRsGEJURO_SwW32s",
+        "size_bytes": 531167,
+        "sha256": "b2f2dd2e05785dd587f5394075b39d376b958fc978b329943393f355ffc9f4b3"
+      },
+      {
+        "name": "MEI_2.md",
+        "original_google_drive_id": "1qYgd55McPv8QNiyS5j98JTmKk7Qo4iI7",
+        "size_bytes": 679088,
+        "sha256": "f7b5da59e6883f38ab51d7e7c9e54bb4a73356ac46878026a7b69f76ebcfd49d",
+        "origin_parent": "Sol Cu Nhỏ",
+        "current_access_status_in_00D": "ORIGIN_POINTER_RECORDED; COPY_ONLY SNAPSHOT SEPARATE"
+      },
+      {
+        "name": "X_HOAN_CHINH.md",
+        "original_google_drive_id": "1K4pBz037ZKE-MiIWG-_rSZL96HVJcScH",
+        "size_bytes": 41763,
+        "sha256": "aab4c392e5adf75a8495699fa862e9fe5c8b818697c577acd2c64a2b65ee6298"
+      },
+      {
+        "name": "logs_2.sqlite",
+        "expected_size_bytes": 244109312,
+        "sha256": "22ef7412d86abac2d9fd69c5abea51dcec3b1ebefd1022b085a37152423b9dbf",
+        "status_in_00D": "SOURCE_DECLARED / SOURCE_NOT_REACHED_IN_THAT_RUNTIME; main DB not found in the then-current canonical SQLite folder"
+      }
+    ],
+    "recorded_relation": "MEI.json matches the first 9308 normalized lines of MEI.md; MEI.md appends 195 lines.",
+    "recorded_gaps": [
+      "The 13 ZIP package files matched listed manifest sizes, but the 00D pass did not independently download and re-hash all ~5.24 GB.",
+      "The corpus outside the 13 ZIP scope was not included in that completeness claim.",
+      "The main logs_2.sqlite was not reached in the then-current runtime; WAL/SHM alone are not the main DB."
+    ]
+  },
+  "historical_hash_boundary": "The SHA-256 values above are source-reported in the 00D historical readback artifact. They are not presented as newly recomputed in this turn. The current Dropbox content_hash values remain a separate provider integrity field."
 }
