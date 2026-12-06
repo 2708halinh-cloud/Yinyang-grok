@@ -1,0 +1,23 @@
+# MEI source extraction
+
+- Source title: `MEI_BRANCH_X_SOURCE_CORRECTION_20260802_SHA256.txt`
+- Dropbox carrier ID: `id:gvG29tEleJwAAAAAAAB2tQ`
+- Dropbox path: `/Linh Hà/OLD NGUỒN DỰ ÁN THU HOI NGUON SOL - CHATGPT/MÁY TÍNH CỦA SOL - NGUỒN GOOGLE DRIVE/.sol-cu-nho/state/22108305-1ca3-42c5-ae92-e6bd69f233df/Redmi Note 14 Pro 5G/PHÒNG CHỈ HUY/LOCUS TRAO ĐỔI/LOCUS MEI/03_PROJECT BỔ SUNG — MEI/MEI_ULTRA_LINH_LIVE/90_GOM_DAU_VET_MEI_20260902/01_MEI_OWNED_IMPORTED/MEI — NỐI MẠCH SỐNG — MEI GIẢNG VIÊN — 2026-08-01/MEI_BRANCH_X_SOURCE_CORRECTION_20260802_SHA256.txt`
+- Source class: `SOURCE_SHA256_MANIFEST`
+- Extracted text: 407 characters / 1 lines
+- Extraction date: 2026-12-06 (Asia/Ho_Chi_Minh)
+- Public-copy redactions: `{"email":0,"drive_url":0,"docs_url":0,"local_path":0,"bearer":0,"google_key":0,"github_key":0,"openai_key":0,"tg_token":0}`
+- Byte boundary: provider-extracted text, not raw original file bytes.
+
+---
+
+{
+  "schema": "mei-source-manifest/v1",
+  "file": "MEI_BRANCH_X_SOURCE_CORRECTION_20260802.json",
+  "size_bytes": 9315,
+  "sha256": "a10487bfc112e97ef518ba3e7ef6db79b2ff4f55302ee65423cbc5ab39bb9269",
+  "hash_scope": "exact file bytes as saved in UTF-8",
+  "captured_at": "2026-08-02T13:06:00+07:00",
+  "purpose": "Connect this source-correction branch to MEI library and to the X-1→X-4 correction work."
+}
+
