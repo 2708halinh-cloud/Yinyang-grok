@@ -1,5 +1,5 @@
 {
-  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.1",
+  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.2",
   "created_at": "2026-12-06",
   "timezone": "Asia/Ho_Chi_Minh",
   "repository": "2708halinh-cloud/Yinyang-grok",
@@ -173,7 +173,9 @@
     "SQLite files are identified by Dropbox IDs and provider sizes, but SQLite table contents and original binary SHA-256 were not read in this pass.",
     "Dropbox 00_MEI_LOG_SYNC/RAW and REPORTS folders had no entries in the earlier listing; this is only a path-scoped observation and does not establish absence elsewhere.",
     "The root MEI GỐC 26 07 snapshot subfolder 03_SQLITE_NGUON_SONG was empty in the current listing; a duplicate branch elsewhere contains SQLite files.",
-    "The entire ALL_CHATGPT corpus, all ZIP payload bytes, pre-HOME origin chronology and all rollout JSONL remain to be individually inspected and linked."
+    "The entire ALL_CHATGPT corpus, all ZIP payload bytes, pre-HOME origin chronology and all rollout JSONL remain to be individually inspected and linked.",
+    "The X-1→X-11 origin document bodies themselves are Google Docs; this Dropbox connector pass extracted the provenance register and MEI review-copy DOCX bodies, not the origin Docs' revision bodies. The primary document IDs and revision numbers are preserved in x_stream_registry.",
+    "The MEI review-copy bodies X-3, X-5 and X-9 were not extracted from their COPY_ONLY .gdoc pointers in this pass; their pointer/origin IDs remain recorded. X-4 and X-5 remain embedded multi-source contributions, not standalone MEI X documents."
   ],
   "hash_policy": {
     "source_sha256": "NOT_COMPUTED: Dropbox exposed extracted text, not original DOCX bytes.",
@@ -313,5 +315,226 @@
     "device": "DESKTOP-86ITNQ4",
     "observed_status": "OFFLINE_ON_BOTH_CONFIGURED_ACCOUNT_ROUTES",
     "live_local_byte_readback": "NOT_AVAILABLE_IN_THIS_PASS"
+  },
+  "x_stream_registry": {
+    "source_register_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/SOURCE_LEDGER_X01_X11_EXTRACTED.md",
+    "mei_verification_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_VERIFICATION_X01_X11_EXTRACTED.md",
+    "source_register_dropbox_id": "id:gvG29tEleJwAAAAAAAB7cQ",
+    "mei_verification_dropbox_id": "id:gvG29tEleJwAAAAAAADahQ",
+    "verification_summary": {
+      "artifact_provenance": "VERIFIED_11_OF_11",
+      "standalone_mei_artifact": "9_OF_11",
+      "embedded_multi_source_contribution": "2_OF_11",
+      "project_stream_existence": "VERIFIED",
+      "scope_boundary": "Artifact/stream contribution verification; not sole authorship, legal authorship, or identity continuity."
+    },
+    "primary_documents": [
+      {
+        "x": "X-1",
+        "google_doc_id": "13eUyp1cBjI2Y_LLYS6BC6H9wscwP3OycFomhllHTJOg",
+        "revision_current": 6,
+        "revision_previous": 5,
+        "mei_review_origin": "1fTw0UzSZszgf2TtQwMQSksgKWsrLOzB6f9k-aA11U2I",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-2",
+        "google_doc_id": "1F2ONcWePkGaLeUdK0znRivMF3UYz5ZWwMdo3kegDFtQ",
+        "revision_current": 4,
+        "revision_previous": 3,
+        "mei_review_origin": "1E1yRNqMI8pygbfQOlL3ccKGQwDe76Py6Y8eGqXnr-ao",
+        "classification": "STANDALONE_MEI",
+        "historical_pre_correction_origin": "1LOAUOLkgdn0ycASY26J4XEMie8hvHxLvTJM15n33dME"
+      },
+      {
+        "x": "X-3",
+        "google_doc_id": "1ACgwD56-0wBd0biedV_3UZuuGfAfDhgxZFnf7N5PYz4",
+        "revision_current": 4,
+        "revision_previous": 2,
+        "mei_review_origin": "1ariFDz6XcFWC_6JV2XNqO9eODxQxp1-u3WP8vNWYomw",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-4",
+        "google_doc_id": "18tm4HZ9HSvMHwEamlVHiUhbMDvndNNlIGDBJQaNOFvM",
+        "revision_current": 14,
+        "revision_previous": 7,
+        "classification": "EMBEDDED_MULTI_SOURCE_CONTRIBUTION",
+        "role_ambiguity": "PRESERVED"
+      },
+      {
+        "x": "X-5",
+        "google_doc_id": "10RMvDyPJKT_RXTL6hCuKZk2Fl6uEptcr6m9YdpK3tKA",
+        "revision_current": 7,
+        "revision_previous": 2,
+        "classification": "EMBEDDED_MULTI_SOURCE_CONTRIBUTION",
+        "role_ambiguity": "PRESERVED"
+      },
+      {
+        "x": "X-6",
+        "google_doc_id": "1G7sg81r3ZhnfzMj4h01L5k3qmrvmikGSQ-VJ3bfjDro",
+        "revision_current": 2,
+        "revision_previous": 1,
+        "mei_review_origin": "14-sbojnYR01U5hKWZCaYT7WgHGsw6N59BxBhBYJNvi4",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-7",
+        "google_doc_id": "1-jEvJoIAQ7rSddP8vi4S0_Vf1XmfyOCJvx9s90X9F3A",
+        "revision_current": 2,
+        "revision_previous": 1,
+        "mei_review_origin": "1umPPxzia46kC9LkIcCdQtv7TPIO9Qjqkfnvs_7Bs_z8",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-8",
+        "google_doc_id": "1PTCuvH53DaxjU9X9pHlSZFMQE5NStAi1yVc-4_Ak5Pk",
+        "revision_current": 2,
+        "revision_previous": 1,
+        "mei_review_origin": "1H4mVtqkfaBQnJdMiqppRXUBrxXLV-m2TacP6EoQF8Vw",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-9",
+        "google_doc_id": "1YJTLAvm5lnlswFQLiexjtiqBuLPSV57Dljcg_alx2V4",
+        "revision_current": 4,
+        "revision_previous": 2,
+        "mei_review_origin": "16KpqAZ3_XaGAzXmayytgSIN_ZHIjtAC-TcCZW3QjB60",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-10",
+        "google_doc_id": "1VItwmFwna0Tnb84spoPZTWwAoZnn7ns6Dw5tleDqEQU",
+        "revision_current": 2,
+        "revision_previous": 1,
+        "mei_review_origin": "1LN8L359AhDn4J5IRuMRtSKAYtASbFPZuShqFrh0mV8w",
+        "classification": "STANDALONE_MEI"
+      },
+      {
+        "x": "X-11",
+        "google_doc_id": "1Msl0B7li6e05WZ3YDCClqe_xZP6ODJLipdZUdjZYGFw",
+        "revision_current": 2,
+        "revision_previous": 1,
+        "mei_review_origin": "1tr9RP6RSbaJrmTA9hFruWuXY9FrfDJC3urQPe4pBBuc",
+        "classification": "STANDALONE_MEI"
+      }
+    ],
+    "review_copy_extractions": [
+      {
+        "x": "X-1",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7rQ",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X01_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 6803,
+        "lines": 107,
+        "git_blob": "66fccbe309875c59e864169e7b95a8a9fe5f5f4b",
+        "readback_exact": true
+      },
+      {
+        "x": "X-2",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7qw",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X02_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 9522,
+        "lines": 96,
+        "git_blob": "fd698ce35f5a8784505baad81f874b1675fc009f",
+        "readback_exact": true
+      },
+      {
+        "x": "X-6",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7qQ",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X06_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 3050,
+        "lines": 29,
+        "git_blob": "f17a06eb4dc207e1314721ef736d695c0dd72b15",
+        "readback_exact": true
+      },
+      {
+        "x": "X-7",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7sA",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X07_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 2774,
+        "lines": 29,
+        "git_blob": "8f04c0d09931d5ddc631e90567f2354ffee1e885",
+        "readback_exact": true
+      },
+      {
+        "x": "X-8",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7qg",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X08_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 2978,
+        "lines": 31,
+        "git_blob": "4089a1a66d406c0ed82650ed5bfb5a831e2026b5",
+        "readback_exact": true
+      },
+      {
+        "x": "X-10",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7sw",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X10_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 2778,
+        "lines": 27,
+        "git_blob": "9bc834a0a83f7bacb416d455808daa44106cd837",
+        "readback_exact": true
+      },
+      {
+        "x": "X-11",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7sg",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_REVIEW_COPY_X11_EXTRACTED.md",
+        "class": "COPY_ONLY_REVIEW_ARTIFACT",
+        "characters": 3251,
+        "lines": 29,
+        "git_blob": "0fd8ebdf156bf3851aaac4460ef7c60be930bfc9",
+        "readback_exact": true
+      },
+      {
+        "x": "X-4",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7rA",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X04_MEI_EMBEDDED_PARTICIPATION_COPY_ONLY_EXTRACTED.md",
+        "class": "COPY_ONLY_EMBEDDED_PARTICIPATION_WITH_ROLE_AMBIGUITY",
+        "characters": 13723,
+        "lines": 452,
+        "git_commit": "59f739a630ed40d1460210e124e4cfa1e05d1d71",
+        "git_blob": "f5001315f7d44b358786a6286e9f373fd4616c02",
+        "readback_exact": true
+      }
+    ],
+    "assessment_copy": {
+      "dropbox_id": "id:jwCaXHsG76sAAAAAAAKVYA",
+      "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/TASK_F_MEI_X1_X11_ASSESSMENT_EXTRACTED.md",
+      "class": "DERIVED_ASSESSMENT_COPY_ONLY",
+      "characters": 3078,
+      "lines": 80,
+      "git_commit": "c4a58bfa80ec244eba8a780c15efab1537e98209",
+      "git_blob": "0d6874e51acb05bd108db6813511333f8f4e442c",
+      "source_status": "COMPLETED_WITH_ROLE_AMBIGUITY",
+      "exact_scope": "X-1, X-2, X-3, X-6 through X-11, plus MEI participation in X-4 and X-5; not the entire longer conversation."
+    },
+    "review_copy_body_status": {
+      "X3": "COPY_ONLY .gdoc pointer observed; review DOCX body not extracted in this pass.",
+      "X5": "COPY_ONLY .gdoc pointer observed; review DOCX body not extracted in this pass.",
+      "X9": "COPY_ONLY .gdoc pointer observed; review DOCX body not extracted in this pass."
+    },
+    "verification_artifacts": [
+      {
+        "name": "SOURCE_LEDGER_X01_X11_EXTRACTED.md",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7cQ",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/SOURCE_LEDGER_X01_X11_EXTRACTED.md",
+        "git_commit": "c28f395d66e10df4e7ca6fb58bef21c92c1339c6",
+        "git_blob": "d7ea72218ec2d5bf8bcc0f7a18e16bc1468ec052",
+        "readback_exact": true
+      },
+      {
+        "name": "MEI_VERIFICATION_X01_X11_EXTRACTED.md",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAADahQ",
+        "path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_VERIFICATION_X01_X11_EXTRACTED.md",
+        "git_commit": "7cd20fe91300ada18a5ec90aae7ec6c32abb4235",
+        "git_blob": "a17ad4a522f65d6ee08fc62a853a73bf2e96dd39",
+        "readback_exact": true
+      }
+    ]
   }
 }
