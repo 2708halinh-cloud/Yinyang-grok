@@ -83,3 +83,12 @@ All hashes in this table are Dropbox provider `content_hash` values, not SHA-256
 
 ### Cross-platform conversation source privacy handling
 The export tree contains additional private conversation carriers: `Xác nhận MEI sẵn sàng.md`, `Locus_mei.json`, a JSON Codex branch, a separate Markdown Codex branch, and a large `Locate MEI LEN DAY.json`. Their provider sizes, hashes and message counts are recorded in the manifest, but raw content was not published because it contains many private email addresses, Drive URLs and local paths. The JSON and Markdown Codex branch exports were not collapsed: they share only three exact message-content matches.
+
+
+## X-1 → X-11 reconstruction-map write
+
+- `MEI_JOURNAL/SOURCE_RECONSTRUCTION.md` created at commit `12f1b79f65ce7b878e0b621d722c2063bcc3cb70`.
+- Git blob `c06f8bdf3858785704240ebf52ac4c38c5bda95a`.
+- Exact GitHub readback: YES.
+- The map distinguishes primary X documents, review-copy bodies, embedded X-4/X-5 contributions, action diary, X_MEI register, primary MEI.md/MEI.json substrates, cross-platform conversation exports, Codex indexes, SQLite carriers, snapshots and derived packages.
+- X-1→X-11 origin IDs and current/previous revisions are stored in `MANIFEST.json`; review copies remain labelled COPY_ONLY.
