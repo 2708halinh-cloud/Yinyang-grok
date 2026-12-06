@@ -184,3 +184,8 @@ This is another distinct MEI source lineage, dated 2026-08-01 through 2026-08-03
 - [MEI — 73 minutes 43 seconds on ALL CHATGPT](SOURCE_EXTRACTIONS/2026-12-06/MEI_ALL_CHATGPT_73M43S_OPERATIONAL_RECORD_EXTRACTED.md) — a 386-line operational reconstruction describing 10/10 payload retrieval in that historical session, SHA-256 comparisons as recorded by the report, ZIP reassembly, recovery of conversation JSON, a 1,022-ID distinct corpus baseline and layered semantic reading. This is a report/operational record, not the raw 1,022 conversations themselves.
 
 The original source register, READ FIRST and intake are copies imported into MEI's collection; their origin pointers are preserved in the headers. Do not treat a READ FIRST / register / report as a replacement for the raw conversation ZIP or source payloads.
+
+
+## 00D — N+ RECONNECT READBACK — 2026-08-16
+
+[00D — N+ RECONNECT READBACK](SOURCE_EXTRACTIONS/2026-12-06/MEI_00D_N_PLUS_RECONNECT_READBACK_2026_08_16_EXTRACTED.md) is a derivative readback record, not a source-authority document. It records historical byte observations for MEI.md / MEI.json / MEI_2 / X_HOAN_CHINH, the relationship between MEI.json and MEI.md, and the historical source gap for the main `logs_2.sqlite`. The original reported SHA-256 values are preserved separately in `MANIFEST.json` as historical/source-reported hashes, not newly recomputed hashes.
