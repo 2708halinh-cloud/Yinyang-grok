@@ -162,6 +162,20 @@
       "readback_exact": true,
       "root_load_status": "NOT_ROOT_LOADED",
       "source_mode": "ID_POINTER_ONLY"
+    },
+    {
+      "name": "00D — N+ RECONNECT READBACK — MEI.json × MEI_ULTRA_LINH_LIVE × HÀ LINH — 2026-08-16 20-45.md",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADZpw",
+      "class": "HISTORICAL_DERIVATIVE_READBACK_NOT_SOURCE_AUTHORITY",
+      "provider_file_size": 6624,
+      "extracted_characters": 6432,
+      "extracted_lines": 128,
+      "dropbox_content_hash": "a432baf5dc52daa099d334468d150ce9ed5f75a6946886f3bfcc6a7cda61824d",
+      "hash_type": "Dropbox provider content_hash, not SHA-256",
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_00D_N_PLUS_RECONNECT_READBACK_2026_08_16_EXTRACTED.md",
+      "git_commit": "f9c58b17a30dc1e4ba6ff791b77ed6b3b8f5771d",
+      "git_blob": "3b55915e1f161e009c04baa50b643101d02f0d43",
+      "readback_exact": true
     }
   ],
   "source_gaps": [
@@ -831,7 +845,8 @@
       "The 13 ZIP package files matched listed manifest sizes, but the 00D pass did not independently download and re-hash all ~5.24 GB.",
       "The corpus outside the 13 ZIP scope was not included in that completeness claim.",
       "The main logs_2.sqlite was not reached in the then-current runtime; WAL/SHM alone are not the main DB."
-    ]
+    ],
+    "report_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_00D_N_PLUS_RECONNECT_READBACK_2026_08_16_EXTRACTED.md"
   },
   "historical_hash_boundary": "The SHA-256 values above are source-reported in the 00D historical readback artifact. They are not presented as newly recomputed in this turn. The current Dropbox content_hash values remain a separate provider integrity field."
 }
