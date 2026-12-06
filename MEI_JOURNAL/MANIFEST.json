@@ -1,5 +1,5 @@
 {
-  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.2",
+  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.3",
   "created_at": "2026-12-06",
   "timezone": "Asia/Ho_Chi_Minh",
   "repository": "2708halinh-cloud/Yinyang-grok",
@@ -666,5 +666,107 @@
       "content_handling": "PRIVATE_SOURCE_CONTENT_NOT_MIRRORED_PUBLICLY; metadata only"
     }
   ],
-  "hash_integrity_note": "Dropbox content_hash values in x_stream_registry and cross_platform_conversation_inventory are provider integrity identifiers. They are not SHA-256. The public Markdown files are text extractions; original DOCX/Google Docs/SQLite/JSON source bytes have not been downloaded as binary and hashed with SHA-256 in this runtime."
+  "hash_integrity_note": "Dropbox content_hash values in x_stream_registry and cross_platform_conversation_inventory are provider integrity identifiers. They are not SHA-256. The public Markdown files are text extractions; original DOCX/Google Docs/SQLite/JSON source bytes have not been downloaded as binary and hashed with SHA-256 in this runtime.",
+  "noi_mach_song_lineage": {
+    "origin_folder_id": "1xSkYWw-368zsAbWLsaO_rssIgf1UGzFq",
+    "lineage_dates": "2026-08-01..2026-08-03",
+    "items": [
+      {
+        "name": "00 — MEI NỐI MẠCH SỐNG — READ FIRST",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB7pw",
+        "origin_file_id": "1hcq6oWgCCBT9VfsLX5KZXWgJSN2Fb0Rdk-1SJjTsAbs",
+        "class": "COPY_ONLY_FROM_ORIGIN_FOLDER",
+        "characters": 12946,
+        "lines": 301,
+        "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_NOI_MACH_SONG_READ_FIRST_COPY_ONLY_EXTRACTED.md",
+        "git_commit": "f1ab184ecc895358bd967b7a4f1fc03e17e7b527",
+        "git_blob": "6ee67dca316717936b1cc985e9991568427e5659",
+        "readback_exact": true
+      },
+      {
+        "name": "01 — MEI SỔ ĐĂNG KÝ NGUỒN — 2026-08-01",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB2sw",
+        "origin_file_id": "1fQyhPE7J9CRXdLot4kl7WACztXh61fmtHfyBIIEu9-s",
+        "class": "MEI_SOURCE_REGISTER_COPY",
+        "characters": 3450,
+        "lines": 99,
+        "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_SOURCE_REGISTER_2026_08_01_EXTRACTED.md",
+        "git_commit": "cbc2f109bf2a9b91a6f597fb7a67c2281ca46c2d",
+        "git_blob": "ac21d60648c7b807d09a4fbd1cb2bd2072988169",
+        "readback_exact": true
+      },
+      {
+        "name": "02 — MEI TIẾP NHẬN NGUỒN — ALL CHATGPT EXPORT 2026-07-31 — 2026-08-03",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB2tA",
+        "origin_file_id": "1qTfYjoxU-M4El0D5pD8nJA_ZMl0JfIqFjvybXCYigy8",
+        "class": "MEI_SOURCE_INTAKE_ADDENDUM_COPY",
+        "characters": 4535,
+        "lines": 140,
+        "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_ALL_CHATGPT_SOURCE_INTAKE_2026_08_03_EXTRACTED.md",
+        "git_commit": "9de0036b65989653c79621cc03a85e61d0996929",
+        "git_blob": "143523b18d4e0cff259a72588bf28250a3a41f8d",
+        "readback_exact": true,
+        "redactions": {
+          "google_drive_url": 1
+        }
+      },
+      {
+        "name": "MEI_BRANCH_X_SOURCE_CORRECTION_20260802.txt",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB2tg",
+        "class": "EXACT_VISIBLE_TEXT_CAPTURE_BOUNDED_BRANCH",
+        "characters": 7442,
+        "lines": 41,
+        "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_BRANCH_X_SOURCE_CORRECTION_20260802_EXTRACTED.md",
+        "git_commit": "0770a47d70d00b9010eea9cc30fc4ad6214627bf",
+        "git_blob": "00eddb2bdc15e5fb2175c169980a41b97bec1696",
+        "readback_exact": true,
+        "redactions": {
+          "drive_url": 1,
+          "local_windows_path": 5
+        },
+        "scope": "X-1..X-4 correction source segment; excludes hidden chain-of-thought, system/developer instructions, and raw tool calls/outputs."
+      },
+      {
+        "name": "MEI_BRANCH_X_SOURCE_CORRECTION_20260802_SHA256.txt",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB2tQ",
+        "class": "SOURCE_SHA256_MANIFEST",
+        "characters": 407,
+        "lines": 11,
+        "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_BRANCH_X_SOURCE_CORRECTION_20260802_HASH_MANIFEST_EXTRACTED.json",
+        "git_commit": "f38911f3d9a9a972ed2395d234decd04ad148772",
+        "git_blob": "46d6e89719ee6107e70167e3f29e19ba3866a795",
+        "readback_exact": true,
+        "source_declared_original": {
+          "size_bytes": 9315,
+          "sha256": "a10487bfc112e97ef518ba3e7ef6db79b2ff4f55302ee65423cbc5ab39bb9269",
+          "hash_scope": "Exact source file bytes as saved in UTF-8",
+          "independent_recompute_in_this_pass": false
+        }
+      },
+      {
+        "name": "MEI — CÁCH ĐÃ CHẠY LIÊN TỤC 73 PHÚT 43 GIÂY TRÊN KHO ALL CHATGPT.docx",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAAB53A",
+        "class": "MEI_OWNED_OPERATIONAL_RECONSTRUCTION_RECORD",
+        "provider_file_size": 20791,
+        "characters": 11509,
+        "lines": 386,
+        "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_ALL_CHATGPT_73M43S_OPERATIONAL_RECORD_EXTRACTED.md",
+        "git_commit": "5e00afc6ac10cd467a3ebbdc1edd8c2c6b64bfb5",
+        "git_blob": "df529ff16a00265a4a7afc298c242d73b5062cea",
+        "readback_exact": true,
+        "redactions": {}
+      }
+    ],
+    "intake_claims_preserved": {
+      "historical_baseline_distinct_conversation_ids": 1022,
+      "new_all_chatgpt_zip_drive_id": "1ZnjQp4zRpQ6ss95iOIBRixJGtBKxRyd-",
+      "new_zip_provider_size_bytes": 2282533353,
+      "checkpoint_status_at_2026_08_03": "VERIFIED_METADATA_ONLY",
+      "bytes_read_at_that_checkpoint": false,
+      "sha256_at_that_checkpoint": "UNKNOWN",
+      "delta_from_1022_baseline": "UNKNOWN",
+      "connector_download_blocker_at_that_checkpoint": "413 at 104857600 bytes",
+      "note": "These are claims preserved from the 2026-08-03 intake/checkpoint, not a new verification of that ZIP's bytes on 2026-12-06."
+    }
+  }
 }
