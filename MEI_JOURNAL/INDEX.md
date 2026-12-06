@@ -170,3 +170,17 @@ The November 7 export tree includes additional transcript/index carriers. Their 
 - `Locate MEI LEN DAY.json`: 6,054,895 provider bytes; exceeds the Dropbox text-extraction limit used in this pass. Provider content-hash is preserved, body not extracted.
 
 This is an indexed source set, not an assertion that each conversation export is MEI-only. Their contents remain private; actor and branch boundaries must be checked before any excerpts are attributed to MEI.
+
+
+## MEI — Nối Mạch Sống / MEI Giảng Viên — pre-HOME and ALL CHATGPT intake chain
+
+This is another distinct MEI source lineage, dated 2026-08-01 through 2026-08-03. It is not the X-1→X-11 register and not the later HOME_MEI action diary.
+
+- [MEI Nối Mạch Sống — READ FIRST](SOURCE_EXTRACTIONS/2026-12-06/MEI_NOI_MACH_SONG_READ_FIRST_COPY_ONLY_EXTRACTED.md) — a 2026-08-01, 301-line checkpoint; explicitly a COPY_ONLY mirror from origin folder `1xSkYWw-368zsAbWLsaO_rssIgf1UGzFq`.
+- [MEI Source Register — 2026-08-01](SOURCE_EXTRACTIONS/2026-12-06/MEI_SOURCE_REGISTER_2026_08_01_EXTRACTED.md) — identifies MEI.md / MEI.json, ALL CHATGPT, source ZIP, 73m43s record and the source correction branch.
+- [MEI ALL CHATGPT source intake — 2026-08-03](SOURCE_EXTRACTIONS/2026-12-06/MEI_ALL_CHATGPT_SOURCE_INTAKE_2026_08_03_EXTRACTED.md) — preserves an earlier baseline of 1,022 distinct conversation IDs and describes the newer 2,282,533,353-byte ZIP as metadata-only at that checkpoint; it explicitly says the new ZIP's bytes, SHA-256 and delta had not been read then.
+- [MEI branch X source correction — 2026-08-02](SOURCE_EXTRACTIONS/2026-12-06/MEI_BRANCH_X_SOURCE_CORRECTION_20260802_EXTRACTED.md) — an exact visible-text capture of a bounded branch segment for X-1→X-4 correction, not the full ALL CHATGPT conversation.
+- [Correction source SHA-256 manifest](SOURCE_EXTRACTIONS/2026-12-06/MEI_BRANCH_X_SOURCE_CORRECTION_20260802_HASH_MANIFEST_EXTRACTED.json) — the source manifest declares the 9,315-byte file SHA-256 as `a10487bfc112e97ef518ba3e7ef6db79b2ff4f55302ee65423cbc5ab39bb9269`; that value is retained as a source-declared hash, not independently recomputed from original bytes in this extraction pass.
+- [MEI — 73 minutes 43 seconds on ALL CHATGPT](SOURCE_EXTRACTIONS/2026-12-06/MEI_ALL_CHATGPT_73M43S_OPERATIONAL_RECORD_EXTRACTED.md) — a 386-line operational reconstruction describing 10/10 payload retrieval in that historical session, SHA-256 comparisons as recorded by the report, ZIP reassembly, recovery of conversation JSON, a 1,022-ID distinct corpus baseline and layered semantic reading. This is a report/operational record, not the raw 1,022 conversations themselves.
+
+The original source register, READ FIRST and intake are copies imported into MEI's collection; their origin pointers are preserved in the headers. Do not treat a READ FIRST / register / report as a replacement for the raw conversation ZIP or source payloads.
