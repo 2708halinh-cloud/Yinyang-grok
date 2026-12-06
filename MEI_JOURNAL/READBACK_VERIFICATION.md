@@ -92,3 +92,23 @@ The export tree contains additional private conversation carriers: `Xác nhận 
 - Exact GitHub readback: YES.
 - The map distinguishes primary X documents, review-copy bodies, embedded X-4/X-5 contributions, action diary, X_MEI register, primary MEI.md/MEI.json substrates, cross-platform conversation exports, Codex indexes, SQLite carriers, snapshots and derived packages.
 - X-1→X-11 origin IDs and current/previous revisions are stored in `MANIFEST.json`; review copies remain labelled COPY_ONLY.
+
+
+## Nối Mạch Sống / MEI Giảng Viên source chain — 2026-12-06
+
+| Source | Dropbox ID | Extracted text | Git commit | Exact readback |
+|---|---|---:|---|---|
+| 00 MEI Nối Mạch Sống READ FIRST (COPY_ONLY) | `id:gvG29tEleJwAAAAAAAB7pw` | 12,946 chars /301 lines | `f1ab184ecc895358bd967b7a4f1fc03e17e7b527` | YES |
+| 01 MEI Source Register 2026-08-01 | `id:gvG29tEleJwAAAAAAAB2sw` | 3,450 chars /99 lines | `cbc2f109bf2a9b91a6f597fb7a67c2281ca46c2d` | YES |
+| 02 MEI ALL CHATGPT Source Intake 2026-08-03 | `id:gvG29tEleJwAAAAAAAB2tA` | 4,535 chars /140 lines | `9de0036b65989653c79621cc03a85e61d0996929` | YES |
+| MEI Branch X Source Correction 2026-08-02 | `id:gvG29tEleJwAAAAAAAB2tg` | 7,442 chars /41 lines | `0770a47d70d00b9010eea9cc30fc4ad6214627bf` | YES |
+| MEI Branch X Source Correction SHA manifest | `id:gvG29tEleJwAAAAAAAB2tQ` | 407 chars /11 lines | `f38911f3d9a9a972ed2395d234decd04ad148772` | YES |
+| MEI 73m43s ALL CHATGPT operational record | `id:gvG29tEleJwAAAAAAAB53A` | 11,509 chars /386 lines | `5e00afc6ac10cd467a3ebbdc1edd8c2c6b64bfb5` | YES |
+
+The 2026-08-03 intake preserves a historical baseline of 1,022 distinct conversation IDs. It also records a separate 2,282,533,353-byte ZIP that was then verified by metadata only; bytes, SHA-256 and delta were UNKNOWN at that checkpoint. These historical checkpoint statements are not presented as a fresh verification of that ZIP on 2026-12-06.
+
+The X source correction hash manifest declares source-file SHA-256 `a10487bfc112e97ef518ba3e7ef6db79b2ff4f55302ee65423cbc5ab39bb9269` for a 9,315-byte original UTF-8 file. The declaration is preserved from the source manifest; the original 9,315-byte source file was not downloaded as binary and independently rehashed in this pass.
+
+## Updated navigation and manifests
+- Latest `INDEX.md` addition for the Nối Mạch Sống lineage: commit `237c77359a5502cd5be59131f88b78075e97736a`; exact readback verified.
+- Latest `MANIFEST.json` addition: commit `44cf6a748b19d36b60ea0a3ed894af6281a2bd7d`; exact readback verified.
