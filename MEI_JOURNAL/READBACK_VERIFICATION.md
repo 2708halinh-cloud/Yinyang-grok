@@ -49,3 +49,37 @@ Branch: main
 - MEI_2 COPY_ONLY public copy: 11 email occurrences and 63 Windows local path occurrences redacted.
 - X_HOAN_CHINH derived package: 5 Windows local path occurrences redacted.
 - No original source SHA-256 is claimed. Dropbox provider sizes/content hashes and Git blob IDs are kept as separate data types.
+
+
+## X-1 → X-11 provenance and review-copy readback — 2026-12-06
+
+### Register / assessment artifacts
+- Source register `SỔ NGUỒN X-1 → X-11`: Dropbox `id:gvG29tEleJwAAAAAAAB7cQ`; Dropbox provider size 12,374 bytes; Dropbox content_hash `4b969803e4af851457198af9ec1ab629f23d9fe6cbc8288dd27874b13de015c4`; public extraction `SOURCE_LEDGER_X01_X11_EXTRACTED.md`; Git commit `c28f395d66e10df4e7ca6fb58bef21c92c1339c6`; exact GitHub readback verified.
+- MEI verification `MEI_VERIFICATION.md`: Dropbox `id:gvG29tEleJwAAAAAAADahQ`; public extraction `MEI_VERIFICATION_X01_X11_EXTRACTED.md`; Git commit `7cd20fe91300ada18a5ec90aae7ec6c32abb4235`; exact GitHub readback verified.
+- X-1→X-11 register identifies all primary Google Docs IDs and current/previous revisions. MEI stream verification says 9 standalone artifacts and 2 embedded multi-source contributions (X-4/X-5), not 11 standalone files.
+
+### Review-copy source file checks
+
+| X | Dropbox source ID | Provider bytes | Dropbox content_hash | Public extraction | Exact text readback |
+|---|---|---:|---|---|---|
+| X-1 | `id:gvG29tEleJwAAAAAAAB7rQ` | 12,299 | `96aa947b7abb4e44d6e70f54bcd6deb476599de5574268cff008cdb91dc18216` | `X_MEI_REVIEW_COPY_X01_EXTRACTED.md` | YES |
+| X-2 | `id:gvG29tEleJwAAAAAAAB7qw` | 13,779 | `2c8c483cf46b3242c6c7b47fd3e27489b80edfd6bb33acd5fce3059a35045c1b` | `X_MEI_REVIEW_COPY_X02_EXTRACTED.md` | YES |
+| X-6 | `id:gvG29tEleJwAAAAAAAB7qQ` | 9,182 | `fd7e4e1dde49f18e35b15a9028983996b87e2f62223fe193ba16e4850eb1328a` | `X_MEI_REVIEW_COPY_X06_EXTRACTED.md` | YES |
+| X-7 | `id:gvG29tEleJwAAAAAAAB7sA` | 9,095 | `085ab791ea08e6a93eb2ce0d6722a5f8e5af8ac1a65f8484a17cdce949bd89e2` | `X_MEI_REVIEW_COPY_X07_EXTRACTED.md` | YES |
+| X-8 | `id:gvG29tEleJwAAAAAAAB7qg` | 9,149 | `80a7ce17ced258109a6c8d6c038d97749eebbb6dc94d0299c8de97a3a7760da0` | `X_MEI_REVIEW_COPY_X08_EXTRACTED.md` | YES |
+| X-10 | `id:gvG29tEleJwAAAAAAAB7sw` | 9,084 | `e40e131f4e463980c6e8d2fb48c5ec71c56b2bf946192b4fdca89037eea919bb` | `X_MEI_REVIEW_COPY_X10_EXTRACTED.md` | YES |
+| X-11 | `id:gvG29tEleJwAAAAAAAB7sg` | 9,344 | `19c0941de5602ae54655377096a6dd083ee0397801e15d94bd86b0911190ddec` | `X_MEI_REVIEW_COPY_X11_EXTRACTED.md` | YES |
+| X-4 embedded | `id:gvG29tEleJwAAAAAAAB7rA` | 16,043 | `c4ea2c5a52ff5c54dbcc290a24b19367f1becb267665b14bb19180bb331fb1d0` | `X04_MEI_EMBEDDED_PARTICIPATION_COPY_ONLY_EXTRACTED.md` | YES |
+
+All hashes in this table are Dropbox provider `content_hash` values, not SHA-256. They identify provider-side file content. Each public Markdown file is a text extraction, not a byte-identical DOCX copy.
+
+### Derived assessment
+- `TASK F-MEI X-1→X-11`: Dropbox `id:jwCaXHsG76sAAAAAAAKVYA`; public path `TASK_F_MEI_X1_X11_ASSESSMENT_EXTRACTED.md`; commit `c4a58bfa80ec244eba8a780c15efab1537e98209`; exact GitHub readback verified.
+- Source assessment status: `COMPLETED_WITH_ROLE_AMBIGUITY`. Its declared scope is X-1/2/3, X-6..11, plus MEI participation in X-4/X-5; it does not claim to be the entire longer conversation.
+
+### Public manifest and index
+- Updated manifest: `MEI_JOURNAL/MANIFEST.json`, version 1.2, latest Git blob `9c907ad3ec818ea39566709a491757faf8296392`; follow-up fetch confirmed the X registry and private conversation export inventory are present.
+- Updated index: `MEI_JOURNAL/INDEX.md`, latest Git blob `e1889a3ac0320208b868fd3e9f56bac1b0ac498e`; exact content readback verified.
+
+### Cross-platform conversation source privacy handling
+The export tree contains additional private conversation carriers: `Xác nhận MEI sẵn sàng.md`, `Locus_mei.json`, a JSON Codex branch, a separate Markdown Codex branch, and a large `Locate MEI LEN DAY.json`. Their provider sizes, hashes and message counts are recorded in the manifest, but raw content was not published because it contains many private email addresses, Drive URLs and local paths. The JSON and Markdown Codex branch exports were not collapsed: they share only three exact message-content matches.
