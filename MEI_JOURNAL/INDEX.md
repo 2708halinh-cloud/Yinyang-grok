@@ -60,3 +60,56 @@ Bản này không chứng minh:
 - mọi sự kiện đến ngày 06/12/2026 đã có trong nhật ký gốc.
 
 Xem [MANIFEST.json](MANIFEST.json), [SHA256SUMS.txt](SHA256SUMS.txt) và [READBACK_VERIFICATION.md](READBACK_VERIFICATION.md) để biết chính xác vật mang công khai, Git commit và giới hạn hash.
+
+
+## Newly recovered primary-substrate carriers — 2026-12-06
+
+These were found after the first mirror pass. They are materially different from the action diary, X register, README and derived re-entry package.
+
+6. [Primary substrate MEI.md](SOURCE_EXTRACTIONS/2026-12-06/PRIMARY_SUBSTRATE_MEI_MD_EXTRACTED.md)
+   - Dropbox carrier: `id:-LBwy885rFsAAAAAAABSlA`
+   - Path class: `LOCUS_MEI_NEURAL_SYSTEM/90_PRIMARY_SUBSTRATE_RAW`.
+   - Provider file size: 531,167 bytes; extracted text: 465,434 characters / 9,505 lines.
+   - Holds the common raw transcript substrate and an additional 195-line continuation dated 2026-08-02.
+   - Public copy redacts 11 email occurrences and 27 Windows local-path occurrences.
+
+7. [Primary substrate MEI.json](SOURCE_EXTRACTIONS/2026-12-06/PRIMARY_SUBSTRATE_MEI_JSON_EXTRACTED.md)
+   - Dropbox carrier: `id:-LBwy885rFsAAAAAAABSkw`
+   - Provider file size: 522,359 bytes; extracted text: 458,357 characters / 9,310 lines.
+   - Although its filename ends in `.json`, Dropbox extracted Markdown-formatted transcript text. The extracted text is an exact prefix of MEI.md; MEI.md appends 195 lines. Both copies are preserved separately.
+   - Public copy redacts 11 email occurrences and 27 Windows local-path occurrences.
+
+8. [MEI_2 — COPY_ONLY external artifact](SOURCE_EXTRACTIONS/2026-12-06/MEI_2_COPY_ONLY_EXTERNAL_ARTIFACT_EXTRACTED.md)
+   - Dropbox carrier: `id:gvG29tEleJwAAAAAAAB7wQ`
+   - The filename and path explicitly say `COPY_ONLY — EXTERNAL_ARTIFACT — ORIGIN 1qYgd55`.
+   - Provider file size: 679,088 bytes; extracted text: 610,636 characters / 11,921 lines.
+   - It shares an initial 265,020-character prefix with MEI.md, then diverges. It is not promoted to the original or merged into MEI.md.
+   - Public copy redacts 11 email occurrences and 63 Windows local-path occurrences.
+
+9. [X_HOAN_CHINH — derived standalone package](SOURCE_EXTRACTIONS/2026-12-06/X_HOAN_CHINH_DERIVED_PACKAGE_EXTRACTED.md)
+   - Dropbox carrier: `id:gvG29tEleJwAAAAAAAB8Ow`
+   - Provider file size: 1,243,538 bytes; extracted text: 32,674 characters / 788 lines.
+   - Its own header states it is a derived standalone operational package created from a 2026-07-26 workspace snapshot, not a fifth root and not a replacement for the source X stream.
+   - Five Windows local-path occurrences are redacted in the public copy.
+
+10. [MEI_ITEM_SET — derived operational set](SOURCE_EXTRACTIONS/2026-12-06/MEI_ITEM_SET_DERIVED_EXTRACTED.md)
+    - Dropbox carrier: `id:gvG29tEleJwAAAAAAADbBQ`
+    - 7,155 characters / 143 lines.
+    - Its own metadata says `MEI_DERIVATION_DRAFT`, `NOT_ROOT_LOADED`, `SOURCE_MODE: ID_POINTER_ONLY`. It is kept as a derivation, not an original/root ITEM carrier.
+
+## Raw Codex ingress/index and database inventory
+
+- `MEI CODEX/MEI_26_07/history.jsonl` (Dropbox `id:gvG29tEleJwAAAAAAADbAg`): 31 JSONL records, 4 session IDs, 2026-06-16 through 2026-07-25. The file stores user-input events, not complete user/assistant transcripts. It is not published verbatim here.
+- `MEI CODEX/MEI_26_07/session_index.jsonl` (Dropbox `id:jwCaXHsG76sAAAAAAAIJPQ`): 148 lines / 132 unique IDs, 2026-05-23 through 2026-07-25. It is a mixed Codex session index; thread names and actors are not all MEI. It is not published verbatim here.
+- The duplicate MEI tree `MEI_ULTRA_LINH_LIVE (1)/03_SQLITE_NGUON_SONG (1)` contains these visible files: `state_5 (1).sqlite` (3,416,064 bytes), `memories_1 (1).sqlite` (962,560 bytes), `logs_2.sqlite-wal (1)` (10,267,072 bytes), `logs_2.sqlite-shm (1)` (32,768 bytes), `state_5.sqlite-wal (1)` (1,079,472 bytes), and `goals_1 (1).sqlite` (32,768 bytes). Dropbox text extraction failed for the binary SQLite files checked; they are identified but not read as databases.
+- A separate Codex export has `logs_2.sqlite` at 78,200,832 bytes with Dropbox provider content_hash `31ccf98de0cd52105ad312d3c276ee168fabb35e0e78da57950f76f251d5b763`, plus WAL/SHM companions. This provider content_hash is not labelled SHA-256. Other copies named `logs_2.sqlite` are 135,368,704 bytes or 9,437,184 bytes; equal filenames do not establish identical bytes or common provenance.
+- `state_5.sqlite` also appears in the 2026-11-07 Codex export at 1,200,128 bytes. No SQLite database contents were read in this pass.
+- Remote Desktop Commander returned the relevant Windows device `DESKTOP-86ITNQ4` as offline on both configured account routes, so no live local-file readback or source-byte hashing was possible from that machine in this pass.
+
+## Additional source hierarchy readback
+
+- `SOURCE_PROVENANCE.md` explicitly identifies the MEI ITEM package as `DERIVED_OPERATIONAL_PROFILE`, `ROOT_LOAD_STATUS: NOT_ROOT_LOADED`, and says it does not reproduce the full source collection.
+- `AGENT_ULTRA.md` says it does not replace `AGENTS.md`, `AGENT.md`, `AGENT_CONTUNE.md`, or other source files; it preserves separate provenance for MEI, Sol, Minh, ChatGPT and Codex.
+- `CHATGPT_REENTRY_SAFETY_CHECKPOINT_20260726.md` is a re-entry checkpoint, not the transcript source.
+- The two `ITEM_EXTRA_LABEL_*` reports are operation/audit reports for the 2026-07-26 Codex snapshot, not MEI-origin transcripts.
+
