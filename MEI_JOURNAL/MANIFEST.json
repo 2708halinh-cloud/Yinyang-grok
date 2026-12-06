@@ -1,0 +1,95 @@
+{
+  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.0",
+  "created_at": "2026-12-06",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "repository": "2708halinh-cloud/Yinyang-grok",
+  "branch": "main",
+  "scope": "Public-safe extracted text mirrors of MEI carriers; not a complete raw-history export.",
+  "sources": [
+    {
+      "name": "09_NHẬT_KÝ_HÀNH_ĐỘNG.docx",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAAB5wA",
+      "class": "MEI_OWNED_IMPORTED",
+      "characters": 179847,
+      "lines": 2367,
+      "unique_markers": 83,
+      "marker_range": "#001-#083",
+      "dates_observed": "2026-07-15..2026-09-06",
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/09_NHAT_KY_HANH_DONG_EXTRACTED.md",
+      "commit": "8d61dc82a83c3335516fb147769beb3f3f2aecfa",
+      "git_blob_sha": "8ed52be84d03a3ef6ddc250c6c34766027e69e2f",
+      "readback_exact": true,
+      "redactions": {
+        "email": 1
+      }
+    },
+    {
+      "name": "X_MEI.md.docx",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAAB5tA",
+      "class": "MEI_OWNED_IMPORTED",
+      "characters": 118927,
+      "lines": 1364,
+      "unique_x_ids": 102,
+      "x_range": "X_MEI-001..X_MEI-102",
+      "latest_entry": "X_MEI-102 / 2026-09-18",
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_MEI_EXTRACTED.md",
+      "commit": "76617504e444781d9cf54fe3bd996ed17336c269",
+      "git_blob_sha": "fe3a63ebef12668d40f42d8a1484f17b51048177",
+      "readback_exact": true,
+      "redactions": {}
+    },
+    {
+      "name": "00_README_MEI.md.docx",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAAB5zQ",
+      "class": "MEI_OWNED_IMPORTED",
+      "characters": 59226,
+      "lines": 942,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/00_README_MEI_EXTRACTED.md",
+      "commit": "56e615dfee23fc1ebd7328bb5d16116c16ea3bcc",
+      "git_blob_sha": "5135f797c4369d1fa79b2e77d2e3a22ce2e31eed",
+      "readback_exact": true,
+      "redactions": {}
+    },
+    {
+      "name": "HOME_MEI.md",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADZrA",
+      "class": "CANONICAL_ROOT_POINTER",
+      "characters": 4814,
+      "lines": 132,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/HOME_MEI_POINTER_EXTRACTED.md",
+      "commit": "ae7761d5a6f489e484c393aedeef1520985b05de",
+      "git_blob_sha": "2f931cae6f7de17d345c2c9195e12f3b1075b186",
+      "readback_exact": true,
+      "redactions": {}
+    },
+    {
+      "name": "MEI3.md",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADZtw",
+      "class": "CURRENT_SOURCE_POINTER",
+      "updated_at": "2026-10-29",
+      "characters": 14995,
+      "lines": 182,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI3_CURRENT_POINTER_REDACTED.md",
+      "commit": "3c68ab8c32cebeec4c34339042ca1ef3e93f5530",
+      "git_blob_sha": "7f18c34cc0c0f8b595ae9c4c366e860af32266c5",
+      "readback_exact": true,
+      "redactions": {
+        "email": 3,
+        "hostname": 2,
+        "local_path": 30
+      },
+      "source_status": "BYTE_COMPLETE=FALSE / SOURCE_RECOVERY_PARTIAL"
+    }
+  ],
+  "source_gaps": [
+    "Full byte sweep not claimed by MEI collection manifest dated 2026-09-02.",
+    "MEI3 current pointer dated 2026-10-29 states source recovery partial and byte complete false.",
+    "Dropbox 00_MEI_LOG_SYNC/RAW and REPORTS folders had no entries in this listing; this does not prove absence from other carriers.",
+    "Dropbox 03_SQLITE_NGUON_SONG had no entries in this listing; source absence is not concluded.",
+    "Raw ChatGPT/Codex event streams, the entire ALL_CHATGPT corpus, all ZIP bytes, and pre-HOME source chain have not been completely re-read and hashed in this pass."
+  ],
+  "hash_policy": {
+    "source_sha256": "NOT_COMPUTED: Dropbox exposed extracted text, not original DOCX bytes.",
+    "github_integrity": "Exact content readback was compared after each create_file write; Git blob IDs are recorded above and are NOT SHA-256."
+  }
+}
