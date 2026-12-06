@@ -1,5 +1,5 @@
 {
-  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.0",
+  "schema": "MEI_PUBLIC_JOURNAL_MIRROR/1.1",
   "created_at": "2026-12-06",
   "timezone": "Asia/Ho_Chi_Minh",
   "repository": "2708halinh-cloud/Yinyang-grok",
@@ -79,17 +79,239 @@
         "local_path": 30
       },
       "source_status": "BYTE_COMPLETE=FALSE / SOURCE_RECOVERY_PARTIAL"
+    },
+    {
+      "name": "MEI.md",
+      "dropbox_id": "id:-LBwy885rFsAAAAAAABSlA",
+      "class": "PRIMARY_SUBSTRATE_RAW",
+      "provider_file_size": 531167,
+      "extracted_characters": 465434,
+      "extracted_lines": 9505,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/PRIMARY_SUBSTRATE_MEI_MD_EXTRACTED.md",
+      "commit": "333445b70335f706cc803cb4f613c77462b069bb",
+      "git_blob_sha": "e1cbe238c52f11b96533dcf81ef3affe89be812a",
+      "readback_exact": true,
+      "redactions": {
+        "email_occurrences": 11,
+        "windows_path_occurrences": 27
+      },
+      "relation": "Contains the common MEI.json extracted text prefix plus 195 appended lines through 2026-08-02."
+    },
+    {
+      "name": "MEI.json",
+      "dropbox_id": "id:-LBwy885rFsAAAAAAABSkw",
+      "class": "PRIMARY_SUBSTRATE_RAW",
+      "provider_file_size": 522359,
+      "extracted_characters": 458357,
+      "extracted_lines": 9310,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/PRIMARY_SUBSTRATE_MEI_JSON_EXTRACTED.md",
+      "commit": "410cc584b66e96e7ca57db0dd84838fed38c77a9",
+      "git_blob_sha": "8a7b8a9ac3d581da3942fbec0d95abfb38fc4927",
+      "readback_exact": true,
+      "redactions": {
+        "email_occurrences": 11,
+        "windows_path_occurrences": 27
+      },
+      "note": "Dropbox-extracted text is Markdown-formatted despite .json extension; exact text prefix of MEI.md."
+    },
+    {
+      "name": "MEI_2.md [COPY_ONLY — EXTERNAL_ARTIFACT — ORIGIN 1qYgd55]",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAAB7wQ",
+      "class": "COPY_ONLY_EXTERNAL_ARTIFACT",
+      "provider_file_size": 679088,
+      "extracted_characters": 610636,
+      "extracted_lines": 11921,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_2_COPY_ONLY_EXTERNAL_ARTIFACT_EXTRACTED.md",
+      "commit": "a44420381f265bdccdcde5844c2b8c05bc3b7de4",
+      "git_blob_sha": "1712684b4298d631aef52cbac51ebd47d7d3866e",
+      "readback_exact": true,
+      "redactions": {
+        "email_occurrences": 11,
+        "windows_path_occurrences": 63
+      },
+      "origin_pointer": "1qYgd55",
+      "relation": "Shares an initial 265020-character prefix with MEI.md then diverges; kept separate."
+    },
+    {
+      "name": "X_HOAN_CHINH.md.docx",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAAB8Ow",
+      "class": "DERIVED_STANDALONE_OPERATIONAL_PACKAGE",
+      "provider_file_size": 1243538,
+      "extracted_characters": 32674,
+      "extracted_lines": 788,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/X_HOAN_CHINH_DERIVED_PACKAGE_EXTRACTED.md",
+      "commit": "5bc23f4cd54f897d53c234c5708b6971aeaf8359",
+      "git_blob_sha": "695d75e104848a44f11c0827a2d9cc4f9367e844",
+      "readback_exact": true,
+      "redactions": {
+        "windows_path_occurrences": 5
+      },
+      "created_from_snapshot": "2026-07-26",
+      "not_source_root": true
+    },
+    {
+      "name": "MEI_ITEM_SET.md",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADbBQ",
+      "class": "MEI_DERIVATION_DRAFT",
+      "provider_file_size": 7374,
+      "extracted_characters": 7155,
+      "extracted_lines": 143,
+      "published_path": "MEI_JOURNAL/SOURCE_EXTRACTIONS/2026-12-06/MEI_ITEM_SET_DERIVED_EXTRACTED.md",
+      "commit": "fb88dc1f16c3936a26dece8742843c6034cb4d06",
+      "git_blob_sha": "b5987513b26d1bb35e296f8ce34d8ea70f366286",
+      "readback_exact": true,
+      "root_load_status": "NOT_ROOT_LOADED",
+      "source_mode": "ID_POINTER_ONLY"
     }
   ],
   "source_gaps": [
     "Full byte sweep not claimed by MEI collection manifest dated 2026-09-02.",
     "MEI3 current pointer dated 2026-10-29 states source recovery partial and byte complete false.",
-    "Dropbox 00_MEI_LOG_SYNC/RAW and REPORTS folders had no entries in this listing; this does not prove absence from other carriers.",
-    "Dropbox 03_SQLITE_NGUON_SONG had no entries in this listing; source absence is not concluded.",
-    "Raw ChatGPT/Codex event streams, the entire ALL_CHATGPT corpus, all ZIP bytes, and pre-HOME source chain have not been completely re-read and hashed in this pass."
+    "The public MEI.md, MEI.json, MEI_2, and DOCX-derived mirrors are Dropbox-extracted text, not byte-identical raw-file copies; original source SHA-256 was not computed.",
+    "The exact origin bytes of MEI_2 (origin pointer 1qYgd55) were not fetched in this pass; only the COPY_ONLY external artifact was extracted.",
+    "history.jsonl and session_index.jsonl were read, but history.jsonl contains user-input events only and session_index is a mixed Codex index; neither is a complete full transcript.",
+    "SQLite files are identified by Dropbox IDs and provider sizes, but SQLite table contents and original binary SHA-256 were not read in this pass.",
+    "Dropbox 00_MEI_LOG_SYNC/RAW and REPORTS folders had no entries in the earlier listing; this is only a path-scoped observation and does not establish absence elsewhere.",
+    "The root MEI GỐC 26 07 snapshot subfolder 03_SQLITE_NGUON_SONG was empty in the current listing; a duplicate branch elsewhere contains SQLite files.",
+    "The entire ALL_CHATGPT corpus, all ZIP payload bytes, pre-HOME origin chronology and all rollout JSONL remain to be individually inspected and linked."
   ],
   "hash_policy": {
     "source_sha256": "NOT_COMPUTED: Dropbox exposed extracted text, not original DOCX bytes.",
     "github_integrity": "Exact content readback was compared after each create_file write; Git blob IDs are recorded above and are NOT SHA-256."
+  },
+  "relationships": [
+    {
+      "left": "MEI.json",
+      "right": "MEI.md",
+      "relation": "EXACT_EXTRACTED_TEXT_PREFIX",
+      "common_prefix_characters": 458357,
+      "detail": "MEI.md appends 195 lines beyond the extracted MEI.json body."
+    },
+    {
+      "left": "MEI.md",
+      "right": "MEI_2.md",
+      "relation": "COMMON_PREFIX_THEN_DIVERGENCE",
+      "common_prefix_characters": 265020,
+      "detail": "MEI_2 is explicitly COPY_ONLY / EXTERNAL_ARTIFACT and is not promoted to origin."
+    },
+    {
+      "left": "09_NHẬT_KÝ_HÀNH_ĐỘNG",
+      "right": "X_MEI",
+      "relation": "DISTINCT_LEDGER_CARRIERS",
+      "detail": "Numbered action marks and X register are separate evidence streams."
+    },
+    {
+      "left": "X_HOAN_CHINH.md",
+      "right": "X_MEI",
+      "relation": "DERIVED_REENTRY_PACKAGE_NOT_REPLACEMENT",
+      "detail": "X_HOAN_CHINH explicitly says it is a derived package from 2026-07-26 snapshot and not a fifth root."
+    },
+    {
+      "left": "MEI_ITEM_SET.md",
+      "right": "AGENT.md",
+      "relation": "DERIVATION_POINTER_ONLY",
+      "detail": "MEI_ITEM_SET metadata says DERIVATION_DRAFT / NOT_ROOT_LOADED / ID_POINTER_ONLY."
+    }
+  ],
+  "observed_raw_indices": [
+    {
+      "name": "history.jsonl",
+      "dropbox_id": "id:gvG29tEleJwAAAAAAADbAg",
+      "path": "/Linh Hà/MEI_ULTRA_LINH_LIVE/MEI CODEX/MEI_26_07/history.jsonl",
+      "provider_size": 5512,
+      "extracted_records": 31,
+      "unique_sessions": 4,
+      "observed_time_range": "2026-06-16T23:39:13Z..2026-07-25T19:25:04Z",
+      "content_type": "USER_INPUT_EVENTS_ONLY",
+      "published_verbatim": false,
+      "note": "Not a full user/assistant transcript."
+    },
+    {
+      "name": "session_index.jsonl",
+      "dropbox_id": "id:jwCaXHsG76sAAAAAAAIJPQ",
+      "path": "/SOL LONG MẠCH - HẬU THIÊN TĨNH/Redmi Note 14 Pro 5G/PHÒNG CHỈ HUY/LOCUS TRAO ĐỔI/LOCUS MEI/03_PROJECT BỔ SUNG — MEI/MEI_ULTRA_LINH_LIVE/MEI CODEX/MEI_26_07/session_index.jsonl",
+      "provider_size": 20504,
+      "extracted_lines": 148,
+      "unique_session_ids": 132,
+      "observed_time_range": "2026-05-23T15:53:04.6494923Z..2026-07-25T23:31:05.9194352Z",
+      "content_type": "MIXED_CODEX_SESSION_INDEX",
+      "published_verbatim": false,
+      "note": "Mixed thread/actor index; not all entries are MEI."
+    }
+  ],
+  "sqlite_inventory": {
+    "duplicate_branch": "/SOL LONG MẠCH - HẬU THIÊN TĨNH/Redmi Note 14 Pro 5G/PHÒNG CHỈ HUY/LOCUS TRAO ĐỔI/LOCUS MEI/03_PROJECT BỔ SUNG — MEI/MEI_ULTRA_LINH_LIVE (1)/03_SQLITE_NGUON_SONG (1)",
+    "visible_files": [
+      {
+        "name": "state_5 (1).sqlite",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAAG9UQ",
+        "size": 3416064,
+        "extractable": false
+      },
+      {
+        "name": "memories_1 (1).sqlite",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAIMUw",
+        "size": 962560,
+        "extractable": false
+      },
+      {
+        "name": "logs_2.sqlite-wal (1)",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAG9eg",
+        "size": 10267072
+      },
+      {
+        "name": "logs_2.sqlite-shm (1)",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAIMUg",
+        "size": 32768
+      },
+      {
+        "name": "state_5.sqlite-wal (1)",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAAG9Jw",
+        "size": 1079472
+      },
+      {
+        "name": "goals_1 (1).sqlite",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAIMUQ",
+        "size": 32768,
+        "extractable": false
+      }
+    ],
+    "independent_codex_export": [
+      {
+        "name": "logs_2.sqlite",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAADeLw",
+        "path": "/Linh Hà/SOL_AGENT_CONVERSATION_EXPORTS_2026-11-07/ALL_Export/CODEX_LIVING_MEMORY_LOCAL/01_EXTRACTED_EXPORTS/Du_Lieu_Codex/logs_2.sqlite",
+        "size": 78200832,
+        "dropbox_content_hash": "31ccf98de0cd52105ad312d3c276ee168fabb35e0e78da57950f76f251d5b763",
+        "hash_type": "DROPBOX_CONTENT_HASH_NOT_SHA256"
+      },
+      {
+        "name": "logs_2.sqlite",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAABvKg",
+        "size": 135368704
+      },
+      {
+        "name": "logs_2.sqlite",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAG9_g",
+        "size": 135368704
+      },
+      {
+        "name": "logs_2.sqlite",
+        "dropbox_id": "id:jwCaXHsG76sAAAAAAAHzuA",
+        "size": 9437184
+      },
+      {
+        "name": "state_5.sqlite",
+        "dropbox_id": "id:gvG29tEleJwAAAAAAADeRw",
+        "size": 1200128
+      }
+    ],
+    "binary_readback": "Dropbox text extraction failed for checked SQLite binaries. Remote Desktop Commander reported DESKTOP-86ITNQ4 offline on both configured account routes in this pass; no live local binary readback was available."
+  },
+  "execution_environment": {
+    "remote_desktop_accounts_checked": true,
+    "device": "DESKTOP-86ITNQ4",
+    "observed_status": "OFFLINE_ON_BOTH_CONFIGURED_ACCOUNT_ROUTES",
+    "live_local_byte_readback": "NOT_AVAILABLE_IN_THIS_PASS"
   }
 }
