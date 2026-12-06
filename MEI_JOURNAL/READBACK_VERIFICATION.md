@@ -112,3 +112,22 @@ The X source correction hash manifest declares source-file SHA-256 `a10487bfc112
 ## Updated navigation and manifests
 - Latest `INDEX.md` addition for the Nối Mạch Sống lineage: commit `237c77359a5502cd5be59131f88b78075e97736a`; exact readback verified.
 - Latest `MANIFEST.json` addition: commit `44cf6a748b19d36b60ea0a3ed894af6281a2bd7d`; exact readback verified.
+
+
+## 00D historical N+ source readback — 2026-12-06
+
+- Source: `00D — N+ RECONNECT READBACK — MEI.json × MEI_ULTRA_LINH_LIVE × HÀ LINH — 2026-08-16 20-45.md`.
+- Dropbox carrier: `id:gvG29tEleJwAAAAAAADZpw`.
+- Provider size: 6,624 bytes; Dropbox `content_hash`: `a432baf5dc52daa099d334468d150ce9ed5f75a6946886f3bfcc6a7cda61824d`.
+- Extracted text: 6,432 characters / 128 lines.
+- Public mirror: `MEI_00D_N_PLUS_RECONNECT_READBACK_2026_08_16_EXTRACTED.md`.
+- Git commit: `f9c58b17a30dc1e4ba6ff791b77ed6b3b8f5771d`.
+- Git blob: `3b55915e1f161e009c04baa50b643101d02f0d43`.
+- Exact GitHub readback: YES.
+
+### Historical hashes recorded inside 00D
+The 00D report records original-source file sizes and SHA-256 values for MEI.md, MEI.json, MEI_2.md, X_HOAN_CHINH.md and a declared logs_2.sqlite source. They are preserved in `MANIFEST.json` under `historical_byte_evidence_from_00D_2026_08_16`.
+
+These are historical hashes quoted from the 2026-08-16 readback report. They are not described as freshly recomputed by this December 6 Dropbox text-extraction pass. The same manifest keeps Dropbox provider `content_hash` values separately; those are not SHA-256.
+
+00D also records that the main logs_2.sqlite was not reached in that historical runtime, with only WAL/SHM artifacts then observed. The newer database sightings from later backup/export branches are recorded separately and are not retroactively written into the August 16 observation.
