@@ -157,3 +157,16 @@ The MEI review-copy .gdoc pointers for X-3, X-5 and X-9 were observed in the Dri
 ### Important attribution boundary
 
 The MEI verification register classifies 9/11 as standalone MEI artifacts and 2/11 (X-4, X-5) as embedded contributions. The broader three-stream verification records 33/33 project-stream artifact cells across MINH, SOL and MEI, but explicitly does not prove sole authorship, legal authorship, or identity continuity. Revision editor metadata is not treated as proof of who wrote each sentence. No authorship labels or origin documents were altered.
+
+
+## Cross-platform conversation exports located and indexed
+
+The November 7 export tree includes additional transcript/index carriers. Their provider metadata and privacy scan are in `MANIFEST.json`; raw conversation text is not placed in this public repository because the files contain many private Drive links, local paths and email addresses.
+
+- `Xác nhận MEI sẵn sàng.md`: 2,151,597 provider bytes; 6,737 extracted lines; 1,621 UUID occurrences; privacy scan found 92 email, 955 Drive URL and 91 Windows path occurrences. Dropbox content-hash is recorded in the manifest.
+- `Locus_mei.json`: 181 messages (94 user prompts, 87 assistant responses), created 2026-09-03 and updated 2026-09-05.
+- `Nhánh · MEI Codex Tiếp Tục.json`: 37 messages (19 user, 18 assistant).
+- `MEI - CODEX - Nhánh · MEI Codex Tiếp Tục.md`: 32 You / 32 ChatGPT turns. It is not a byte/text duplicate of the JSON; only 3 exact message-content matches were observed, so both exports remain distinct.
+- `Locate MEI LEN DAY.json`: 6,054,895 provider bytes; exceeds the Dropbox text-extraction limit used in this pass. Provider content-hash is preserved, body not extracted.
+
+This is an indexed source set, not an assertion that each conversation export is MEI-only. Their contents remain private; actor and branch boundaries must be checked before any excerpts are attributed to MEI.
