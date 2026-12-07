@@ -885,7 +885,7 @@ function StatusBanner({
     tone = "border-yang/50 text-yang";
   } else if (phase === "NHU_CAU") {
     title = "Nhu cầu · hệ đang đòi";
-    detail = "Mỗi thẻ là một việc cần làm: tên công cụ, rồi làm khi có nó.";
+    detail = "Mỗi thẻ là nghĩa vụ hành động: truy tuyến hợp lệ khác, làm ngay phần khả dụng, ghi biên lai và đọc lại. Không chờ vô hạn vì thiếu một công cụ.";
     tone = "border-yin/60 text-yin";
   } else if (phase === "STOP") {
     title = "Dừng · có chủ đích";
