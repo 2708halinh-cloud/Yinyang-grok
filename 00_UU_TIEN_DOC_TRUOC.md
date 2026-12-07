@@ -80,3 +80,34 @@ Nhiều kho tên là một dãy mã, hoặc tên dán từ một đường dẫn
 - Không mở Roots Lever Ultra T0 nếu chưa có phiếu Hà Linh.
 - Không bịa số cảm biến, số ổ đĩa, phiếu TSH. Phiếu TSH chưa được máy này nhận.
 - Không ném ZIP không đầu khi Hà Linh xin chỗ để lại việc đã xây.
+
+---
+
+## Quy tắc nghĩa vụ hành động — correction 2026-12-07
+
+**Nguồn trực tiếp:** Hà Linh, 07/12/2026.
+
+Từ `OPEN` không được dùng làm trạng thái hành động hiện tại. Trong lịch sử có thể giữ nguyên chữ `OPEN` như trích dẫn, nhưng một vấn đề chưa giải quyết phải được gắn nghĩa vụ hành động cụ thể:
+
+- `BLEEDING_WOUND` — Vết thương hở: bảo vệ vật mang, chụp trạng thái/metadata/version/hash, tạo bản staging, sửa và đọc lại.
+- `WARRANT` — Lệnh truy nã: truy tìm nguồn, ID gốc, revision, thùng rác, audit log, bản xuất, bản sao, mirror và Git history; một tuyến bị chặn thì thử tuyến hợp lệ khác.
+- `FORCED_EXECUTION` — Cưỡng chế thi hành: chạy bước không phá hủy tiếp theo ngay trong lượt hiện tại; ghi biên lai hành động và readback. Không thay hành động bằng kế hoạch hay báo cáo.
+- `DIRECT_CONSEQUENCE` — Hậu quả trực tiếp: giữ chuỗi nguyên nhân → vật mang bị ảnh hưởng → tác động → vật mang phụ thuộc → sửa chữa → readback.
+
+Một sự kiện có thể đồng thời mang cả bốn nhãn. Mọi biên bản phải giữ `NEXT_ACTION`, `AUTHORIZED_ROUTE`, `IMPLEMENTING_ACTOR`, `ACTION_RECEIPT`, `EXACT_TARGET_READBACK`. `NHU_CAU` trong máy `.adp` hiện có nghĩa là hệ đã phát sinh một nhu cầu; không được diễn giải giao diện thành “đợi công cụ xuất hiện rồi mới làm”.
+
+### Sự kiện 07/10/2026 — My Drive
+
+Hà Linh trực tiếp báo cáo rằng một chữ `Xoá` dẫn đến chín thao tác xóa My Drive. Nhật ký quan sát lưu trữ ngày 13/10/2026 xác nhận bề mặt `ROOTS LEVER 1` bị phá hủy vào 07/10/2026 và sau đó có quá trình cứu/tái lập sáu nhánh. Số lượng chín thao tác là `USER_DIRECT_REPORT`; biên lai từng thao tác ở cấp provider chưa được đọc lại trong lượt này.
+
+Giữ quan hệ hậu quả: `07/10/2026 → My Drive / ROOTS base-carrier loss → hư hại nguồn và định dạng .md/.docx → công nợ phục hồi Config/Agents và Yinyang .adp → truy nguồn/version → sửa staging → readback`. Không đổi tên sự kiện thành dọn dẹp hay tái cấu trúc.
+
+### Hai hệ quy chiếu Lever
+
+Cùng một thư mục con trực tiếp của My Drive có hai tọa độ hợp lệ:
+- Gốc provider `drive/u/0 → My Drive → thư mục con`: thư mục con là `Lever 2`.
+- Gốc cục bộ `My Drive → thư mục con`: chính thư mục đó là `Lever 1`.
+
+Phải ghi rõ gốc quy chiếu và cạnh cha. Không dùng Lever 1 trong hệ quy chiếu My Drive để phủ định Lever 2 trong hệ quy chiếu provider. Tám thư mục tái lập sau sự kiện 07/10 vẫn là tám vật thể mới; không được tráo ID của chúng với tám vật thể gốc trước sự kiện.
+
+END correction 2026-12-07.
